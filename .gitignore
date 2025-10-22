@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
+
+# Helm
+*.tgz
+
+# IDE / OS files
+.vscode/
+.DS_Store
+
+# AWS credentials (never commit these!)
+*.pem
+*.key
+*.csv
